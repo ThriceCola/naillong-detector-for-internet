@@ -1,4 +1,4 @@
-# naillong-detector-for-internet
+# nailong-detector-for-internet
 
 The models in this repository were trained using YOLO V11. The dataset consists of a collection of memes and publicly available images sourced from the internet.
 
